@@ -1,5 +1,7 @@
 # Great Lakes Water Levels
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=great-lakes-water-levels)
+
 Live briefing for the **Great Lakes–St. Lawrence system**: CHS water levels on the classic system-profile graphic, plus maps for temperature, wind, and surface conditions.
 
 **Site:** https://colinpjack.github.io/great-lakes-levels/  
